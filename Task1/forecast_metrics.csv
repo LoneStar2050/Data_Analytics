@@ -1,0 +1,13 @@
+model,subset,n_origins,RMSE,MAE,RMSE_h1,RMSE_h12
+persistence,all,71700,18.334,10.849,15.764,20.394
+persistence,active,52142,20.101,13.93,18.381,20.992
+persistence,shutdown,19558,12.454,2.636,3.196,18.705
+persistence,transition(>50C/h),2035,60.739,46.243,35.816,84.957
+ridge,all,71700,15.926,9.556,13.133,18.182
+ridge,active,52142,16.791,11.501,15.092,17.85
+ridge,shutdown,19558,13.352,4.372,5.012,19.037
+ridge,transition(>50C/h),2035,53.006,37.525,29.343,75.734
+gradient_boosting,all,71700,14.595,8.506,12.337,16.349
+gradient_boosting,active,52142,15.825,10.889,14.361,16.662
+gradient_boosting,shutdown,19558,10.644,2.154,2.854,15.483
+gradient_boosting,transition(>50C/h),2035,44.786,30.072,26.041,64.436

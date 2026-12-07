@@ -1,0 +1,5 @@
+state,active_hours,anomaly_events,anomaly_minutes,events_per_1000h,pct_time_anomalous
+Degraded (cold outlet),1113.08,21,835,18.87,1.25
+High load,12916.17,278,9655,21.52,1.25
+Normal load,9836.92,189,7605,19.21,1.29
+Startup/Unstable,503.42,14,440,27.81,1.46

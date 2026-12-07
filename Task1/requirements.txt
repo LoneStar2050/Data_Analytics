@@ -1,0 +1,10 @@
+# Task 1 - Cyclone sensor analysis
+# Install with:  pip install -r requirements.txt
+# Needs Python 3.11 or newer (tested on 3.13)
+
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1        # lets pandas read data/data.xlsx
+scikit-learn>=1.4    # KMeans, IsolationForest, Ridge, HistGradientBoosting
+matplotlib>=3.8
+seaborn>=0.13

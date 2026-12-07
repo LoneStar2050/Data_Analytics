@@ -1,0 +1,7 @@
+rank_bm25
+faiss-cpu
+sentence-transformers
+transformers
+torch
+pypdf
+numpy

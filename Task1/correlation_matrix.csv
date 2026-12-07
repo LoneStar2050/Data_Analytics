@@ -1,0 +1,7 @@
+,Cyclone_Inlet_Gas_Temp,Cyclone_Gas_Outlet_Temp,Cyclone_Material_Temp,Cyclone_Outlet_Gas_draft,Cyclone_cone_draft,Cyclone_Inlet_Draft
+Cyclone_Inlet_Gas_Temp,1.0,0.992,0.965,-0.904,-0.901,-0.903
+Cyclone_Gas_Outlet_Temp,0.992,1.0,0.956,-0.899,-0.894,-0.899
+Cyclone_Material_Temp,0.965,0.956,1.0,-0.87,-0.868,-0.869
+Cyclone_Outlet_Gas_draft,-0.904,-0.899,-0.87,1.0,0.969,0.995
+Cyclone_cone_draft,-0.901,-0.894,-0.868,0.969,1.0,0.97
+Cyclone_Inlet_Draft,-0.903,-0.899,-0.869,0.995,0.97,1.0

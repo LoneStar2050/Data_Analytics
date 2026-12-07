@@ -1,0 +1,6 @@
+anomaly_id,start,end,duration_min,state,state_before,state_after,n_flagged,peak_score,top_variables,detail,hours_to_next_shutdown
+77,2017-12-08 23:00,2017-12-09 01:50,170,Normal load,Startup/Unstable,Normal load,21,0.693,"inlet_draft_std1h, inlet_temp, cone_draft_std1h",inlet_draft_std1h high (6.4 sd); inlet_temp high (5.5 sd); cone_draft_std1h high (4.5 sd),92.33
+358,2019-02-17 06:35,2019-02-17 19:45,790,Normal load,Normal load,Normal load,96,0.691,"inlet_temp_std1h, inlet_draft, outlet_draft",inlet_temp_std1h high (4.7 sd); inlet_draft high (4.5 sd); outlet_draft high (3.9 sd),187.17
+289,2018-09-03 08:50,2018-09-03 10:50,120,High load,Startup/Unstable,High load,16,0.709,"inlet_temp_std1h, inlet_draft_std1h, cone_draft_std1h",inlet_temp_std1h high (5.8 sd); inlet_draft_std1h high (5.0 sd); cone_draft_std1h high (4.4 sd),285.92
+465,2019-12-25 05:50,2019-12-25 10:55,305,Normal load,Startup/Unstable,Normal load,49,0.691,"inlet_temp, inlet_temp_std1h, inlet_draft",inlet_temp high (5.4 sd); inlet_temp_std1h high (5.2 sd); inlet_draft high (5.1 sd),1410.33
+149,2018-04-28 13:50,2018-04-28 15:30,100,Degraded (cold outlet),Shutdown,Degraded (cold outlet),19,0.694,"inlet_draft, outlet_draft, inlet_draft_std1h",inlet_draft high (7.8 sd); outlet_draft high (5.8 sd); inlet_draft_std1h high (5.3 sd),10.5
